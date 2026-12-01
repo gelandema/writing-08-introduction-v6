@@ -1,0 +1,217 @@
+{
+  "case_id": "synthetic-writing08",
+  "status": "pass",
+  "task_mode": "full_introduction",
+  "primary_output": "intro.md",
+  "intro_path": "intro.md",
+  "audit_path": "audit.json",
+  "source_status": "sufficient",
+  "source_limitations": [
+    "The synthetic fixture library contains only three records and does not support an exhaustive field-level claim."
+  ],
+  "evidence_anchors": [
+    {
+      "id": "M-method",
+      "kind": "section",
+      "source": "manuscript.md",
+      "quote": "We introduce CrossNoise, a calibration method that combines language-agnostic representation alignment with noise-weighted retrieval. The method uses five labels per class and down-weights retrieved items whose agreement scores fall below a validated threshold.",
+      "line_start": 7,
+      "line_end": 7
+    },
+    {
+      "id": "F-pipeline",
+      "kind": "figure",
+      "label": "Figure 1",
+      "source": "manuscript.md",
+      "quote": "Figure 1. The CrossNoise pipeline aligns representations, scores retrieval agreement, and estimates calibrated confidence.",
+      "line_start": 9,
+      "line_end": 9
+    },
+    {
+      "id": "M-experiments",
+      "kind": "section",
+      "source": "manuscript.md",
+      "quote": "We evaluate CrossNoise on six language pairs using the same five-label split and a retrieval pool with thirty percent synthetic label noise.",
+      "line_start": 13,
+      "line_end": 13
+    },
+    {
+      "id": "T-language",
+      "kind": "table",
+      "label": "Table 1",
+      "source": "manuscript.md",
+      "quote": "Table 1. Cross-lingual calibration results on six language pairs; mean expected calibration error is 0.121 for CrossNoise and 0.184 for the strongest baseline.",
+      "line_start": 15,
+      "line_end": 15
+    },
+    {
+      "id": "M-efficiency",
+      "kind": "section",
+      "source": "manuscript.md",
+      "quote": "We also measure inference latency and retrieval storage on one synthetic hardware configuration. CrossNoise reduces retrieval storage by forty percent relative to dense retrieval while adding two milliseconds of latency per example.",
+      "line_start": 17,
+      "line_end": 17
+    },
+    {
+      "id": "T-cost",
+      "kind": "table",
+      "label": "Table 2",
+      "source": "manuscript.md",
+      "quote": "Table 2. Efficiency on the synthetic hardware configuration: forty percent less retrieval storage and two milliseconds additional latency per example.",
+      "line_start": 19,
+      "line_end": 19
+    }
+  ],
+  "claims": [
+    {
+      "id": "C-bg-alpha",
+      "text": "AlphaCal reports improved calibration on English benchmarks with 100 labels per class and clean reference data, but it does not evaluate five-label supervision or noisy retrieval [@alpha2021].",
+      "citations": ["alpha2021"],
+      "evidence_anchors": ["ref:alpha2021"]
+    },
+    {
+      "id": "C-related-budget",
+      "text": "AlphaCal and GammaNoise both use 100 labels per class, whereas BetaRetrieve uses five; thus only BetaRetrieve supplies evidence for the few-label component of the target setting [@alpha2021; @beta2022; @gamma2024].",
+      "citations": ["alpha2021", "beta2022", "gamma2024"],
+      "evidence_anchors": ["ref:alpha2021", "ref:beta2022", "ref:gamma2024"]
+    },
+    {
+      "id": "C-related-retrieval",
+      "text": "AlphaCal and BetaRetrieve use clean reference or retrieval data, while GammaNoise explicitly studies noisy retrieval [@alpha2021; @beta2022; @gamma2024].",
+      "citations": ["alpha2021", "beta2022", "gamma2024"],
+      "evidence_anchors": ["ref:alpha2021", "ref:beta2022", "ref:gamma2024"]
+    },
+    {
+      "id": "C-gap-setting",
+      "text": "Across the supplied studies, no cited evaluation combines five-label supervision with noisy retrieval: AlphaCal and GammaNoise use 100 labels, BetaRetrieve assumes clean retrieval, and GammaNoise's noise evaluation retains the larger label budget [@alpha2021; @beta2022; @gamma2024].",
+      "citations": ["alpha2021", "beta2022", "gamma2024"],
+      "evidence_anchors": ["ref:alpha2021", "ref:beta2022", "ref:gamma2024"]
+    },
+    {
+      "id": "C-gap-language",
+      "text": "A second gap concerns evaluation language: all three cited studies report English-only evaluation and do not test cross-lingual transfer [@alpha2021; @beta2022; @gamma2024].",
+      "citations": ["alpha2021", "beta2022", "gamma2024"],
+      "evidence_anchors": ["ref:alpha2021", "ref:beta2022", "ref:gamma2024"]
+    },
+    {
+      "id": "C-gap-cost",
+      "text": "Finally, GammaNoise leaves inference cost unreported despite introducing noise-oriented retrieval [@gamma2024].",
+      "citations": ["gamma2024"],
+      "evidence_anchors": ["ref:gamma2024"]
+    },
+    {
+      "id": "C-contrib-method",
+      "text": "We introduce CrossNoise, a calibration method that combines language-agnostic representation alignment with noise-weighted retrieval for five-label supervision and noisy retrieval, as instantiated in the pipeline in Figure 1.",
+      "citations": [],
+      "evidence_anchors": ["M-method", "F-pipeline"]
+    },
+    {
+      "id": "C-contrib-eval",
+      "text": "We evaluate CrossNoise on six language pairs under a common five-label split and thirty percent synthetic retrieval noise, reporting mean expected calibration error of 0.121 compared with 0.184 for the strongest synthetic baseline in Table 1.",
+      "citations": [],
+      "evidence_anchors": ["M-experiments", "T-language"]
+    },
+    {
+      "id": "C-contrib-cost",
+      "text": "We characterize efficiency on one synthetic hardware configuration, reporting forty percent less retrieval storage and two milliseconds of additional latency per example in Table 2; these measurements are not extrapolated to other hardware or unrestricted retrieval pools.",
+      "citations": [],
+      "evidence_anchors": ["M-efficiency", "T-cost"]
+    }
+  ],
+  "reference_evidence": [
+    {
+      "reference": "alpha2021",
+      "finding": "AlphaCal reports improved calibration on English benchmarks.",
+      "conditions": "100 labels per class and clean reference data.",
+      "limitations": "No five-label supervision, noisy retrieval, or cross-lingual evaluation is reported in the supplied abstract.",
+      "evidence_anchors": ["ref:alpha2021"]
+    },
+    {
+      "reference": "beta2022",
+      "finding": "BetaRetrieve studies few-label calibration with retrieval.",
+      "conditions": "Five labels per class, clean retrieval, and English datasets.",
+      "limitations": "No noisy-retrieval or cross-lingual evaluation is reported.",
+      "evidence_anchors": ["ref:beta2022"]
+    },
+    {
+      "reference": "gamma2024",
+      "finding": "GammaNoise studies noisy retrieval for calibration.",
+      "conditions": "100 labels per class and English datasets.",
+      "limitations": "No five-label or cross-lingual evaluation is reported; inference cost is not reported.",
+      "evidence_anchors": ["ref:gamma2024"]
+    }
+  ],
+  "related_work_groups": [
+    {
+      "id": "W-calibration",
+      "theme": "Calibration under label-budget and retrieval-quality constraints",
+      "claim_ids": ["C-related-budget", "C-related-retrieval"],
+      "citations": ["alpha2021", "beta2022", "gamma2024"],
+      "shared_dimensions": ["label budget", "retrieval condition", "evaluation language"]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G-setting",
+      "statement": "Across the supplied studies, no cited evaluation combines five-label supervision with noisy retrieval: AlphaCal and GammaNoise use 100 labels, BetaRetrieve assumes clean retrieval, and GammaNoise's noise evaluation retains the larger label budget [@alpha2021; @beta2022; @gamma2024].",
+      "basis": "common_limitation",
+      "derived_from": ["alpha2021", "beta2022", "gamma2024"],
+      "shared_limitation": "None of the supplied studies evaluates the joint five-label and noisy-retrieval setting.",
+      "evidence_anchors": ["ref:alpha2021", "ref:beta2022", "ref:gamma2024"],
+      "filled_by": ["K-method"]
+    },
+    {
+      "id": "G-language",
+      "statement": "A second gap concerns evaluation language: all three cited studies report English-only evaluation and do not test cross-lingual transfer [@alpha2021; @beta2022; @gamma2024].",
+      "basis": "common_limitation",
+      "derived_from": ["alpha2021", "beta2022", "gamma2024"],
+      "shared_limitation": "The supplied evaluations are English-only and do not test cross-lingual transfer.",
+      "evidence_anchors": ["ref:alpha2021", "ref:beta2022", "ref:gamma2024"],
+      "filled_by": ["K-eval"]
+    },
+    {
+      "id": "G-cost",
+      "statement": "Finally, GammaNoise leaves inference cost unreported despite introducing noise-oriented retrieval [@gamma2024].",
+      "basis": "uncovered_scenario",
+      "derived_from": ["gamma2024"],
+      "scenario": "Inference-cost reporting for noise-oriented retrieval.",
+      "evidence_anchors": ["ref:gamma2024"],
+      "filled_by": ["K-cost"]
+    }
+  ],
+  "contributions": [
+    {
+      "id": "K-method",
+      "statement": "We introduce CrossNoise, a calibration method that combines language-agnostic representation alignment with noise-weighted retrieval for five-label supervision and noisy retrieval, as instantiated in the pipeline in Figure 1.",
+      "addresses_gaps": ["G-setting"],
+      "evidence_anchors": ["M-method", "F-pipeline"]
+    },
+    {
+      "id": "K-eval",
+      "statement": "We evaluate CrossNoise on six language pairs under a common five-label split and thirty percent synthetic retrieval noise, reporting mean expected calibration error of 0.121 compared with 0.184 for the strongest synthetic baseline in Table 1.",
+      "addresses_gaps": ["G-language"],
+      "evidence_anchors": ["M-experiments", "T-language"]
+    },
+    {
+      "id": "K-cost",
+      "statement": "We characterize efficiency on one synthetic hardware configuration, reporting forty percent less retrieval storage and two milliseconds of additional latency per example in Table 2; these measurements are not extrapolated to other hardware or unrestricted retrieval pools.",
+      "addresses_gaps": ["G-cost"],
+      "evidence_anchors": ["M-efficiency", "T-cost"]
+    }
+  ],
+  "coverage": {
+    "audit_recent": false,
+    "key": ["alpha2021"],
+    "representative": ["beta2022", "gamma2024"],
+    "note": "No exhaustive or recency audit is claimed for this synthetic three-record fixture."
+  },
+  "uncertainty": [
+    "All scientific statements are synthetic and serve only as a software example."
+  ],
+  "changes": [
+    "Wrote the complete four-part draft directly, then mapped only its key claims and reused source anchors."
+  ],
+  "limitations": [
+    "Only the three supplied synthetic records and manuscript were used; semantic review remains necessary."
+  ]
+}

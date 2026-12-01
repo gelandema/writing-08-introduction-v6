@@ -1,0 +1,5 @@
+{
+  "case_id": "synthetic-writing08",
+  "output_contract": ["intro_path", "audit_path"],
+  "description": "SYNTHETIC fixture for software testing only; not a real research case."
+}

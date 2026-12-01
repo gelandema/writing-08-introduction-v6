@@ -1,0 +1,408 @@
+{
+  "status": "pass",
+  "tests_passed": 32,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "tests_total": 32,
+  "workflow": "task.md/output_contract first; real source extraction; direct complete deliverable; lightweight post-write audit",
+  "semantic_limit": "These are software regression tests, not scientific semantic validation or an official score.",
+  "records": [
+    {
+      "name": "full_introduction_bib_without_heavy_matrix_or_recent_audit",
+      "status": "pass",
+      "detail": {
+        "case_id": "synthetic-writing08",
+        "status": "pass",
+        "task_mode": "full_introduction",
+        "primary_output": "intro.md",
+        "semantic_review_required": true,
+        "checks": [
+          "bibtex_ris_json_discovery",
+          "source_quotes_lines_and_real_pdf_pages",
+          "complete_introduction_four_sections_only_when_requested",
+          "no_fixed_1000_character_threshold",
+          "citation_keys_and_honest_source_boundary",
+          "lightweight_visible_claim_mapping",
+          "one_reusable_evidence_record_per_source",
+          "grouped_comparison_without_repeated_comparison_cells",
+          "gap_evidence_and_contribution_actual_result_correspondence",
+          "recent_only_when_requested_or_scoped"
+        ],
+        "errors": [],
+        "warnings": [],
+        "references_used": [
+          "alpha2021",
+          "beta2022",
+          "gamma2024"
+        ],
+        "reference_count": 3
+      }
+    },
+    {
+      "name": "repeat_bib",
+      "status": "pass",
+      "detail": "{\n  \"case_id\": \"synthetic-writing08\",\n  \"status\": \"pass\",\n  \"task_mode\": \"full_introduction\",\n  \"primary_output\": \"intro.md\",\n  \"semantic_review_required\": true,\n  \"checks\": [\n    \"bibtex_ris_json_discovery\",\n    \"source_quotes_lines_and_real_pdf_pages\",\n    \"complete_introduction_four_sections_only_when_requested\",\n    \"no_fixed_1000_character_threshold\",\n    \"citation_keys_and_honest_source_boundary\",\n    \"lightweight_visible_claim_mapping\",\n    \"one_reusable_evidence_record_per_source\",\n    \"grouped_comparison_without_repeated_comparison_cells\",\n    \"gap_evidence_and_contribution_actual_result_correspondence\",\n    \"recent_only_when_requested_or_scoped\"\n  ],\n  \"errors\": [],\n  \"warnings\": [],\n  \"references_used\": [\n    \"alpha2021\",\n    \"beta2022\",\n    \"gamma2024\"\n  ],\n  \"reference_count\": 3\n}"
+    },
+    {
+      "name": "harbor_contract_bib",
+      "status": "pass",
+      "detail": "{\"case_id\": \"synthetic-writing08\", \"contract_complete\": true, \"unresolved\": [], \"artifact_count\": 2}"
+    },
+    {
+      "name": "full_introduction_ris_without_heavy_matrix_or_recent_audit",
+      "status": "pass",
+      "detail": {
+        "case_id": "synthetic-writing08",
+        "status": "pass",
+        "task_mode": "full_introduction",
+        "primary_output": "intro.md",
+        "semantic_review_required": true,
+        "checks": [
+          "bibtex_ris_json_discovery",
+          "source_quotes_lines_and_real_pdf_pages",
+          "complete_introduction_four_sections_only_when_requested",
+          "no_fixed_1000_character_threshold",
+          "citation_keys_and_honest_source_boundary",
+          "lightweight_visible_claim_mapping",
+          "one_reusable_evidence_record_per_source",
+          "grouped_comparison_without_repeated_comparison_cells",
+          "gap_evidence_and_contribution_actual_result_correspondence",
+          "recent_only_when_requested_or_scoped"
+        ],
+        "errors": [],
+        "warnings": [],
+        "references_used": [
+          "alpha2021",
+          "beta2022",
+          "gamma2024"
+        ],
+        "reference_count": 3
+      }
+    },
+    {
+      "name": "repeat_ris",
+      "status": "pass",
+      "detail": "{\n  \"case_id\": \"synthetic-writing08\",\n  \"status\": \"pass\",\n  \"task_mode\": \"full_introduction\",\n  \"primary_output\": \"intro.md\",\n  \"semantic_review_required\": true,\n  \"checks\": [\n    \"bibtex_ris_json_discovery\",\n    \"source_quotes_lines_and_real_pdf_pages\",\n    \"complete_introduction_four_sections_only_when_requested\",\n    \"no_fixed_1000_character_threshold\",\n    \"citation_keys_and_honest_source_boundary\",\n    \"lightweight_visible_claim_mapping\",\n    \"one_reusable_evidence_record_per_source\",\n    \"grouped_comparison_without_repeated_comparison_cells\",\n    \"gap_evidence_and_contribution_actual_result_correspondence\",\n    \"recent_only_when_requested_or_scoped\"\n  ],\n  \"errors\": [],\n  \"warnings\": [],\n  \"references_used\": [\n    \"alpha2021\",\n    \"beta2022\",\n    \"gamma2024\"\n  ],\n  \"reference_count\": 3\n}"
+    },
+    {
+      "name": "harbor_contract_ris",
+      "status": "pass",
+      "detail": "{\"case_id\": \"synthetic-writing08\", \"contract_complete\": true, \"unresolved\": [], \"artifact_count\": 2}"
+    },
+    {
+      "name": "full_introduction_json_without_heavy_matrix_or_recent_audit",
+      "status": "pass",
+      "detail": {
+        "case_id": "synthetic-writing08",
+        "status": "pass",
+        "task_mode": "full_introduction",
+        "primary_output": "intro.md",
+        "semantic_review_required": true,
+        "checks": [
+          "bibtex_ris_json_discovery",
+          "source_quotes_lines_and_real_pdf_pages",
+          "complete_introduction_four_sections_only_when_requested",
+          "no_fixed_1000_character_threshold",
+          "citation_keys_and_honest_source_boundary",
+          "lightweight_visible_claim_mapping",
+          "one_reusable_evidence_record_per_source",
+          "grouped_comparison_without_repeated_comparison_cells",
+          "gap_evidence_and_contribution_actual_result_correspondence",
+          "recent_only_when_requested_or_scoped"
+        ],
+        "errors": [],
+        "warnings": [],
+        "references_used": [
+          "alpha2021",
+          "beta2022",
+          "gamma2024"
+        ],
+        "reference_count": 3
+      }
+    },
+    {
+      "name": "repeat_json",
+      "status": "pass",
+      "detail": "{\n  \"case_id\": \"synthetic-writing08\",\n  \"status\": \"pass\",\n  \"task_mode\": \"full_introduction\",\n  \"primary_output\": \"intro.md\",\n  \"semantic_review_required\": true,\n  \"checks\": [\n    \"bibtex_ris_json_discovery\",\n    \"source_quotes_lines_and_real_pdf_pages\",\n    \"complete_introduction_four_sections_only_when_requested\",\n    \"no_fixed_1000_character_threshold\",\n    \"citation_keys_and_honest_source_boundary\",\n    \"lightweight_visible_claim_mapping\",\n    \"one_reusable_evidence_record_per_source\",\n    \"grouped_comparison_without_repeated_comparison_cells\",\n    \"gap_evidence_and_contribution_actual_result_correspondence\",\n    \"recent_only_when_requested_or_scoped\"\n  ],\n  \"errors\": [],\n  \"warnings\": [],\n  \"references_used\": [\n    \"alpha2021\",\n    \"beta2022\",\n    \"gamma2024\"\n  ],\n  \"reference_count\": 3\n}"
+    },
+    {
+      "name": "harbor_contract_json",
+      "status": "pass",
+      "detail": "{\"case_id\": \"synthetic-writing08\", \"contract_complete\": true, \"unresolved\": [], \"artifact_count\": 2}"
+    },
+    {
+      "name": "related_only_short_tex_task_format_and_no_1000_threshold",
+      "status": "pass",
+      "detail": {
+        "case_id": "synthetic-writing08",
+        "status": "pass",
+        "task_mode": "related_work_only",
+        "primary_output": "related.tex",
+        "semantic_review_required": true,
+        "checks": [
+          "bibtex_ris_json_discovery",
+          "source_quotes_lines_and_real_pdf_pages",
+          "task_mode_without_fixed_four_sections",
+          "no_fixed_1000_character_threshold",
+          "citation_keys_and_honest_source_boundary",
+          "lightweight_visible_claim_mapping",
+          "one_reusable_evidence_record_per_source",
+          "grouped_comparison_without_repeated_comparison_cells",
+          "gap_evidence_and_contribution_actual_result_correspondence",
+          "recent_only_when_requested_or_scoped"
+        ],
+        "errors": [],
+        "warnings": [],
+        "references_used": [
+          "alpha2021",
+          "beta2022"
+        ],
+        "reference_count": 3
+      }
+    },
+    {
+      "name": "enforce_only_explicit_task_length",
+      "status": "pass",
+      "detail": "{\n  \"case_id\": \"synthetic-writing08\",\n  \"status\": \"fail\",\n  \"task_mode\": \"related_work_only\",\n  \"primary_output\": \"related.tex\",\n  \"semantic_review_required\": true,\n  \"checks\": [\n    \"bibtex_ris_json_discovery\",\n    \"source_quotes_lines_and_real_pdf_pages\",\n    \"task_mode_without_fixed_four_sections\",\n    \"no_fixed_1000_character_threshold\",\n    \"citation_keys_and_honest_source_boundary\",\n    \"lightweight_visible_claim_mapping\",\n    \"one_reusable_evidence_record_per_source\",\n    \"grouped_comparison_without_repeated_comparison_cells\",\n    \"gap_evidence_and_contribution_actual_result_correspondence\",\n    \"recent_only_when_requested_or_scoped\"\n  ],\n  \"errors\": [\n    \"Task explicit minimum length not met: 59 < 500 words\"\n  ],\n  \"warnings\": [],\n  \"references_used\": [\n    \"alpha2021\",\n    \"beta2022\"\n  ],\n  \"reference_count\": 3\n}"
+    },
+    {
+      "name": "rewrite_mode_short_without_introduction_structure",
+      "status": "pass",
+      "detail": {
+        "case_id": "synthetic-writing08",
+        "status": "pass",
+        "task_mode": "rewrite",
+        "primary_output": "revised.txt",
+        "semantic_review_required": true,
+        "checks": [
+          "bibtex_ris_json_discovery",
+          "source_quotes_lines_and_real_pdf_pages",
+          "task_mode_without_fixed_four_sections",
+          "no_fixed_1000_character_threshold",
+          "citation_keys_and_honest_source_boundary",
+          "lightweight_visible_claim_mapping",
+          "one_reusable_evidence_record_per_source",
+          "grouped_comparison_without_repeated_comparison_cells",
+          "gap_evidence_and_contribution_actual_result_correspondence",
+          "recent_only_when_requested_or_scoped"
+        ],
+        "errors": [],
+        "warnings": [],
+        "references_used": [],
+        "reference_count": 0
+      }
+    },
+    {
+      "name": "rewrite_requires_actual_change_record",
+      "status": "pass",
+      "detail": "{\n  \"case_id\": \"synthetic-writing08\",\n  \"status\": \"fail\",\n  \"task_mode\": \"rewrite\",\n  \"primary_output\": \"revised.txt\",\n  \"semantic_review_required\": true,\n  \"checks\": [\n    \"bibtex_ris_json_discovery\",\n    \"source_quotes_lines_and_real_pdf_pages\",\n    \"task_mode_without_fixed_four_sections\",\n    \"no_fixed_1000_character_threshold\",\n    \"citation_keys_and_honest_source_boundary\",\n    \"lightweight_visible_claim_mapping\",\n    \"one_reusable_evidence_record_per_source\",\n    \"grouped_comparison_without_repeated_comparison_cells\",\n    \"gap_evidence_and_contribution_actual_result_correspondence\",\n    \"recent_only_when_requested_or_scoped\"\n  ],\n  \"errors\": [\n    \"Rewrite mode requires a nonempty change record\"\n  ],\n  \"warnings\": [],\n  \"references_used\": [],\n  \"reference_count\": 0\n}"
+    },
+    {
+      "name": "contribution_check_actual_result_mode",
+      "status": "pass",
+      "detail": {
+        "case_id": "synthetic-writing08",
+        "status": "pass",
+        "task_mode": "contribution_check",
+        "primary_output": "contribution-check.md",
+        "semantic_review_required": true,
+        "checks": [
+          "bibtex_ris_json_discovery",
+          "source_quotes_lines_and_real_pdf_pages",
+          "task_mode_without_fixed_four_sections",
+          "no_fixed_1000_character_threshold",
+          "citation_keys_and_honest_source_boundary",
+          "lightweight_visible_claim_mapping",
+          "one_reusable_evidence_record_per_source",
+          "grouped_comparison_without_repeated_comparison_cells",
+          "gap_evidence_and_contribution_actual_result_correspondence",
+          "recent_only_when_requested_or_scoped"
+        ],
+        "errors": [],
+        "warnings": [],
+        "references_used": [],
+        "reference_count": 0
+      }
+    },
+    {
+      "name": "reject_unknown_citation",
+      "status": "pass",
+      "detail": "Rejected: Unknown citation keys"
+    },
+    {
+      "name": "reject_fabricated_evidence_quote",
+      "status": "pass",
+      "detail": "Rejected: Evidence quote not found"
+    },
+    {
+      "name": "reject_nonexistent_figure",
+      "status": "pass",
+      "detail": "Rejected: Figure/table label absent"
+    },
+    {
+      "name": "reject_empty_full_introduction_part",
+      "status": "pass",
+      "detail": "Rejected: Required section is empty"
+    },
+    {
+      "name": "reject_missing_actual_group_comparison",
+      "status": "pass",
+      "detail": "Rejected: two-work/two-dimension group"
+    },
+    {
+      "name": "reject_broken_gap_contribution_link",
+      "status": "pass",
+      "detail": "Rejected: not bidirectional"
+    },
+    {
+      "name": "reject_missing_source_limitation",
+      "status": "pass",
+      "detail": "Rejected: lacks limitations"
+    },
+    {
+      "name": "reject_invisible_claim_mapping",
+      "status": "pass",
+      "detail": "Rejected: exact visible text"
+    },
+    {
+      "name": "reject_metadata_only_attribution",
+      "status": "pass",
+      "detail": "{\n  \"case_id\": \"synthetic-writing08\",\n  \"status\": \"fail\",\n  \"task_mode\": \"full_introduction\",\n  \"primary_output\": \"intro.md\",\n  \"semantic_review_required\": true,\n  \"checks\": [\n    \"bibtex_ris_json_discovery\",\n    \"source_quotes_lines_and_real_pdf_pages\",\n    \"complete_introduction_four_sections_only_when_requested\",\n    \"no_fixed_1000_character_threshold\",\n    \"citation_keys_and_honest_source_boundary\",\n    \"lightweight_visible_claim_mapping\",\n    \"one_reusable_evidence_record_per_source\",\n    \"grouped_comparison_without_repeated_comparison_cells\",\n    \"gap_evidence_and_contribution_actual_result_correspondence\",\n    \"recent_only_when_requested_or_scoped\"\n  ],\n  \"errors\": [\n    \"Title/metadata alone cannot support a substantive attribution: alpha2021\",\n    \"Title/metadata alone cannot support a substantive attribution: beta2022\",\n    \"Title/metadata alone cannot support a substantive attribution: gamma2024\"\n  ],\n  \"warnings\": [],\n  \"references_used\": [\n    \"alpha2021\",\n    \"beta2022\",\n    \"gamma2024\"\n  ],\n  \"reference_count\": 3\n}"
+    },
+    {
+      "name": "missing_sources_honest_short_partial",
+      "status": "pass",
+      "detail": {
+        "case_id": "synthetic-writing08",
+        "status": "partial",
+        "task_mode": "full_introduction",
+        "primary_output": "intro.md",
+        "semantic_review_required": true,
+        "checks": [
+          "bibtex_ris_json_discovery",
+          "source_quotes_lines_and_real_pdf_pages",
+          "complete_introduction_four_sections_only_when_requested",
+          "no_fixed_1000_character_threshold",
+          "citation_keys_and_honest_source_boundary",
+          "lightweight_visible_claim_mapping",
+          "one_reusable_evidence_record_per_source",
+          "grouped_comparison_without_repeated_comparison_cells",
+          "gap_evidence_and_contribution_actual_result_correspondence",
+          "recent_only_when_requested_or_scoped"
+        ],
+        "errors": [],
+        "warnings": [],
+        "references_used": [],
+        "reference_count": 0
+      }
+    },
+    {
+      "name": "recent_audit_only_when_task_requires",
+      "status": "pass",
+      "detail": "{\n  \"case_id\": \"synthetic-writing08\",\n  \"status\": \"fail\",\n  \"task_mode\": \"full_introduction\",\n  \"primary_output\": \"intro.md\",\n  \"semantic_review_required\": true,\n  \"checks\": [\n    \"bibtex_ris_json_discovery\",\n    \"source_quotes_lines_and_real_pdf_pages\",\n    \"complete_introduction_four_sections_only_when_requested\",\n    \"no_fixed_1000_character_threshold\",\n    \"citation_keys_and_honest_source_boundary\",\n    \"lightweight_visible_claim_mapping\",\n    \"one_reusable_evidence_record_per_source\",\n    \"grouped_comparison_without_repeated_comparison_cells\",\n    \"gap_evidence_and_contribution_actual_result_correspondence\",\n    \"recent_only_when_requested_or_scoped\"\n  ],\n  \"errors\": [\n    \"Requested recent audit needs coverage.recent_since\",\n    \"Requested recent audit needs relevant recent citations or explicit reviewed-candidate exclusions\"\n  ],\n  \"warnings\": [],\n  \"references_used\": [\n    \"alpha2021\",\n    \"beta2022\",\n    \"gamma2024\"\n  ],\n  \"reference_count\": 3\n}"
+    },
+    {
+      "name": "scoped_recent_audit_without_library_exhaustion",
+      "status": "pass",
+      "detail": "{\n  \"case_id\": \"synthetic-writing08\",\n  \"status\": \"pass\",\n  \"task_mode\": \"full_introduction\",\n  \"primary_output\": \"intro.md\",\n  \"semantic_review_required\": true,\n  \"checks\": [\n    \"bibtex_ris_json_discovery\",\n    \"source_quotes_lines_and_real_pdf_pages\",\n    \"complete_introduction_four_sections_only_when_requested\",\n    \"no_fixed_1000_character_threshold\",\n    \"citation_keys_and_honest_source_boundary\",\n    \"lightweight_visible_claim_mapping\",\n    \"one_reusable_evidence_record_per_source\",\n    \"grouped_comparison_without_repeated_comparison_cells\",\n    \"gap_evidence_and_contribution_actual_result_correspondence\",\n    \"recent_only_when_requested_or_scoped\"\n  ],\n  \"errors\": [],\n  \"warnings\": [],\n  \"references_used\": [\n    \"alpha2021\",\n    \"beta2022\",\n    \"gamma2024\"\n  ],\n  \"reference_count\": 3\n}"
+    },
+    {
+      "name": "real_pdftotext_two_page_extraction",
+      "status": "pass",
+      "detail": {
+        "stdout": "{\"status\": \"indexed\", \"pdftotext_available\": true, \"records\": {\"extracted\": 1, \"indexed\": 3}, \"index\": \"<workspace>\\\\.selftest-work\\\\task-first-zxfw2f1e\\\\pdf-extracted\\\\source-index.json\"}\n",
+        "record": {
+          "source": "alpha.pdf",
+          "sha256": "e4d88e3c01223ead465134ae497deb2e370c8ffcca831ae5b049bf93563b0c3f",
+          "kind": "pdf",
+          "status": "extracted",
+          "text_path": "alpha-9c020ca42406.txt",
+          "page_count": 2,
+          "pages": [
+            {
+              "page": 1,
+              "text_line_start": 2,
+              "text_line_end": 2,
+              "characters": 58
+            },
+            {
+              "page": 2,
+              "text_line_start": 5,
+              "text_line_end": 5,
+              "characters": 61
+            }
+          ],
+          "extractor": "pdftotext",
+          "warning": null
+        }
+      }
+    },
+    {
+      "name": "markdown_directly_indexed_not_rewritten",
+      "status": "pass",
+      "detail": {
+        "source": "manuscript.md",
+        "sha256": "92f8032f8b1887455712b87dff953b6adf2224eea689b8a1d8b4c830c6a9cdb6",
+        "kind": "text",
+        "status": "indexed",
+        "line_count": 23,
+        "read_instruction": "Read the original UTF-8 file; anchors may use its line numbers."
+      }
+    },
+    {
+      "name": "pdf_quote_verified_on_actual_page",
+      "status": "pass",
+      "detail": {
+        "case_id": "synthetic-writing08",
+        "status": "pass",
+        "task_mode": "related_work_only",
+        "primary_output": "pdf-related.md",
+        "semantic_review_required": true,
+        "checks": [
+          "actual_source_extraction_index",
+          "bibtex_ris_json_discovery",
+          "source_quotes_lines_and_real_pdf_pages",
+          "task_mode_without_fixed_four_sections",
+          "no_fixed_1000_character_threshold",
+          "citation_keys_and_honest_source_boundary",
+          "lightweight_visible_claim_mapping",
+          "one_reusable_evidence_record_per_source",
+          "grouped_comparison_without_repeated_comparison_cells",
+          "gap_evidence_and_contribution_actual_result_correspondence",
+          "recent_only_when_requested_or_scoped"
+        ],
+        "errors": [],
+        "warnings": [],
+        "references_used": [
+          "alpha2021"
+        ],
+        "reference_count": 1
+      }
+    },
+    {
+      "name": "reject_pdf_quote_on_wrong_page",
+      "status": "pass",
+      "detail": "{\n  \"case_id\": \"synthetic-writing08\",\n  \"status\": \"fail\",\n  \"task_mode\": \"related_work_only\",\n  \"primary_output\": \"pdf-related.md\",\n  \"semantic_review_required\": true,\n  \"checks\": [\n    \"actual_source_extraction_index\",\n    \"bibtex_ris_json_discovery\",\n    \"source_quotes_lines_and_real_pdf_pages\",\n    \"task_mode_without_fixed_four_sections\",\n    \"no_fixed_1000_character_threshold\",\n    \"citation_keys_and_honest_source_boundary\",\n    \"lightweight_visible_claim_mapping\",\n    \"one_reusable_evidence_record_per_source\",\n    \"grouped_comparison_without_repeated_comparison_cells\",\n    \"gap_evidence_and_contribution_actual_result_correspondence\",\n    \"recent_only_when_requested_or_scoped\"\n  ],\n  \"errors\": [\n    \"PDF quote not found on extracted page 2: P-alpha\"\n  ],\n  \"warnings\": [],\n  \"references_used\": [\n    \"alpha2021\"\n  ],\n  \"reference_count\": 1\n}"
+    },
+    {
+      "name": "no_pdftotext_is_honest_and_noninstalling",
+      "status": "pass",
+      "detail": {
+        "stdout": "{\"status\": \"indexed\", \"pdftotext_available\": false, \"records\": {\"unavailable\": 1}, \"index\": \"<workspace>\\\\.selftest-work\\\\task-first-zxfw2f1e\\\\pdf-unavailable-index\\\\source-index.json\"}",
+        "record": {
+          "source": "scan.pdf",
+          "sha256": "e4d88e3c01223ead465134ae497deb2e370c8ffcca831ae5b049bf93563b0c3f",
+          "kind": "pdf",
+          "status": "unavailable",
+          "error": "pdftotext was not found; no PDF text was extracted. Install nothing on its behalf; disclose this limit."
+        }
+      }
+    },
+    {
+      "name": "harbor_adapter_internal_selftest",
+      "status": "pass",
+      "detail": "{\"case_id\": \"synthetic\", \"task_mode\": \"related_work_only\", \"primary_output\": \"custom.md\", \"contract_fields\": [\"report_path\", \"missing_field\"], \"input_count\": 2}\n{\"case_id\": \"synthetic\", \"contract_complete\": false, \"unresolved\": [\"missing_field\"], \"artifact_count\": 4}\n{\"case_id\": \"synthetic\", \"contract_complete\": false, \"unresolved\": [\"report_path\", \"missing_field\"], \"artifact_count\": 4}\nHARBOR CASE SELFTEST PASS: 5 checks (schema fields, task mode/file, dynamic binding, null/partial/fail, mismatch rejection)"
+    }
+  ],
+  "temporary_cases_cleaned": true
+}

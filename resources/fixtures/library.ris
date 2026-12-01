@@ -1,0 +1,29 @@
+TY  - JOUR
+ID  - alpha2021
+TI  - AlphaCal for Scoped Calibration
+AU  - Alex Alpha
+AU  - Riley Chen
+PY  - 2021
+JO  - Synthetic Methods Archive
+AB  - On English benchmarks, AlphaCal improves calibration with 100 labels per class and clean reference data. It is not evaluated with five-label supervision or noisy retrieval.
+ER  -
+
+TY  - CONF
+ID  - beta2022
+TI  - BetaRetrieve in Few-Label Calibration
+AU  - Bo Beta
+AU  - Sam Rivera
+PY  - 2022
+T2  - Proceedings of Synthetic Retrieval Studies
+AB  - BetaRetrieve studies five labels per class with clean retrieval on English datasets. It does not evaluate noisy retrieval pools or cross-lingual transfer.
+ER  -
+
+TY  - JOUR
+ID  - gamma2024
+TI  - GammaNoise for Robust Retrieval
+AU  - Gwen Gamma
+AU  - Li Noor
+PY  - 2024
+JO  - Synthetic Robustness Letters
+AB  - GammaNoise studies noisy retrieval with 100 labels per class on English datasets. It does not evaluate five-label supervision or cross-lingual transfer, and inference cost is not reported.
+ER  -

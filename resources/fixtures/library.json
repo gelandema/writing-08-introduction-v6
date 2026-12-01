@@ -1,0 +1,31 @@
+{
+  "references": [
+    {
+      "id": "alpha2021",
+      "type": "article",
+      "title": "AlphaCal for Scoped Calibration",
+      "author": [{"given": "Alex", "family": "Alpha"}, {"given": "Riley", "family": "Chen"}],
+      "issued": {"date-parts": [[2021]]},
+      "container-title": "Synthetic Methods Archive",
+      "abstract": "On English benchmarks, AlphaCal improves calibration with 100 labels per class and clean reference data. It is not evaluated with five-label supervision or noisy retrieval."
+    },
+    {
+      "id": "beta2022",
+      "type": "inproceedings",
+      "title": "BetaRetrieve in Few-Label Calibration",
+      "author": [{"given": "Bo", "family": "Beta"}, {"given": "Sam", "family": "Rivera"}],
+      "issued": {"date-parts": [[2022]]},
+      "container-title": "Proceedings of Synthetic Retrieval Studies",
+      "abstract": "BetaRetrieve studies five labels per class with clean retrieval on English datasets. It does not evaluate noisy retrieval pools or cross-lingual transfer."
+    },
+    {
+      "id": "gamma2024",
+      "type": "article",
+      "title": "GammaNoise for Robust Retrieval",
+      "author": [{"given": "Gwen", "family": "Gamma"}, {"given": "Li", "family": "Noor"}],
+      "issued": {"date-parts": [[2024]]},
+      "container-title": "Synthetic Robustness Letters",
+      "abstract": "GammaNoise studies noisy retrieval with 100 labels per class on English datasets. It does not evaluate five-label supervision or cross-lingual transfer, and inference cost is not reported."
+    }
+  ]
+}
